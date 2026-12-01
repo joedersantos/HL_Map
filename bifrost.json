@@ -1,0 +1,19 @@
+{
+    "bifrostVersion":  "2.0.0-dev",
+    "libraryVersion":  "0.11.0",
+    "product":  {
+                    "name":  "HL_Map",
+                    "type":  "indicator",
+                    "language":  "pt-BR",
+                    "magic":  0
+                },
+    "estagio":  "prototipo",
+    "backtest":  {
+                     "defaultScenario":  "",
+                     "tolerance":  {
+                                       "trades":  0,
+                                       "netProfitPct":  0.5,
+                                       "maxDDPct":  0.5
+                                   }
+                 }
+}

@@ -1,0 +1,5 @@
+# Evidence\ é gerada pelas ferramentas (só o último de cada tipo importa); Tester\baselines\ fica versionada.
+Evidence/
+*.ex5
+*.log
+.claude/settings.local.json
